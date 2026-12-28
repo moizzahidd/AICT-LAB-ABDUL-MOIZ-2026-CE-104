@@ -1,27 +1,24 @@
 # AICT-LAB-ABDUL-MOIZ-2026-CE-104
-Aict lab portfolio containing all taks
-AICT Lab Portfolio 2026
+# AICT Lab Portfolio 2026
 
-Student Name: Abdul Moiz
-Registration Number: 2026-CE-104
-Department: Computer Science
+### Student Name: Abdul Moiz. 
+### Registration Number: 2026-CE-104. 
+### Department: Computer Engineering 
 
-Introduction
+### This repository contains my ICT laboratory assignments and practical work for 2026.
 
-This repository contains my ICT laboratory assignments and practical work for 2026.
+## Portfolio Contents
 
-Portfolio Contents
-
-1. MS Word
+## 1. MS Word
 
 - Lab Task 1
 
-2. MS Excel
+## 2. MS Excel
 
 - Lab Task 2 (i)
 - Lab Task 2 (ii)
 
-3. SNAP Programming
+## 3. SNAP Programming
 
 - Lab Task 3
 - Lab Task 4 (i)
@@ -29,5 +26,5 @@ Portfolio Contents
 - Lab Task 5
 - Lab Task 6
 
-Submitted by: Abdul Moiz
-Registration Number: 2026-CE-104
+### Submitted by: Abdul Moiz
+### Registration Number: 2026-CE-104
